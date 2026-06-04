@@ -1,0 +1,18 @@
+{
+  "name": "Code Visual",
+  "short_name": "Code Visual",
+  "description": "Biblioteca visual para gestionar marcas, paletas, archivos y sistemas de identidad.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#02040A",
+  "theme_color": "#005BFF",
+  "icons": [
+    {
+      "src": "./assets/visualcore-logo-white.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
